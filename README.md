@@ -11,7 +11,7 @@ The network has a theoretical memory capacity of approximately **0.138 × N** pa
 ## Install
 
 ```bash
-git clone https://github.com/yourusername/hopfield-network.git
+git clone https://github.com/ruedaniels/hopfield-network.git
 cd hopfield-network
 python3.11 -m venv .venv
 source .venv/bin/activate
