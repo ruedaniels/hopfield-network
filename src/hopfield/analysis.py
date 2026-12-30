@@ -57,7 +57,7 @@ def capacity_sweep(
 
     Trains a fresh network for each value of P and measures recall
     accuracy at the given noise level. Expect accuracy to drop sharply
-    near P = 0.138 * n_neurons (McEliece capacity limit).
+    near P = 0.138 * n_neurons (Amit et al., 1985 capacity limit).
 
     Parameters
     ----------
