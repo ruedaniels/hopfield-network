@@ -72,13 +72,13 @@ Energy decreases monotonically at every async update step, proving convergence t
 ![Convergence](figures/convergence.png)
 
 ### Capacity Heatmap
-Recall accuracy across pattern count (P) and noise level. The blue dashed line marks the theoretical capacity limit P ≈ 0.138N = 13 for N=100.
+Recall accuracy across pattern count (P) and noise level. The blue dashed line marks the theoretical capacity limit P = round(0.138N) = 14 for N=100.
 
 ![Capacity Heatmap](figures/capacity_heatmap.png)
 
 ## Capacity Limits
 
-The network stores patterns reliably up to P ≈ 0.138 × N (McEliece, 1987). For N=100 neurons this is ~13 patterns. Beyond this limit retrieval accuracy drops sharply because spurious attractors — stable states that don't correspond to any stored pattern — begin to dominate.
+The network stores patterns reliably up to P ≈ 0.138 × N (Amit, Gutfreund & Sompolinsky, 1985). For N=100 neurons this is ~13 patterns. Beyond this limit retrieval accuracy drops sharply because spurious attractors — stable states that don't correspond to any stored pattern — begin to dominate.
 
 ## Known Limitations
 
@@ -105,4 +105,5 @@ demo.ipynb          — End-to-end demo notebook
 ## References
 
 - Hopfield, J.J. (1982). Neural networks and physical systems with emergent collective computational abilities. *PNAS*, 79(8), 2554–2558.
+- Amit, D.J., Gutfreund, H., & Sompolinsky, H. (1985). Storing infinite numbers of patterns in a spin-glass model of neural networks. *Physical Review Letters*, 55(14), 1530–1533.
 - McEliece, R.J. et al. (1987). The capacity of the Hopfield associative memory. *IEEE Transactions on Information Theory*, 33(4), 461–482.
